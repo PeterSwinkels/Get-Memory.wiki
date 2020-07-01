@@ -1,0 +1,1 @@
+Is meant for use with the appropriate privileges between 32bit processes only.
